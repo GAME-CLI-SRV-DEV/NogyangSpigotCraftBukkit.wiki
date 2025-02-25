@@ -10,6 +10,6 @@
 이후 상상 프로젝트가 개시되고 녹양스피곳이 개발 중단되면서 브랜드가 폐지되었으나, 1.21.4에서 새로운 모습으로 부활하였습니다. 이후 2025년, 페이퍼의 하드포크를 따르기로 한 결정에 따라 저장소가 개편될 예정입니다.
 
 # 콘텐츠
-[서버 만들기](https://github.com/GAME-CLI-SRV-DEV/OneKoreaSpigotCraftBukkit/wiki/Server)\
-[플러그인](https://github.com/GAME-CLI-SRV-DEV/OneKoreaSpigotCraftBukkit/wiki/Plugin)\
-[ProtocolLib과 친해지기](https://github.com/GAME-CLI-SRV-DEV/OneKoreaSpigotCraftBukkit/wiki/Packet)
+[서버 만들기](https://github.com/GAME-CLI-SRV-DEV/NogyangSpigotCraftBukkit/wiki/Server)\
+[플러그인](https://github.com/GAME-CLI-SRV-DEV/NogyangSpigotCraftBukkit/wiki/Plugin)\
+[ProtocolLib과 친해지기](https://github.com/GAME-CLI-SRV-DEV/NogyangSpigotCraftBukkit/wiki/Packet)
