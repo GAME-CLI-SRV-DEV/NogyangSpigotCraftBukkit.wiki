@@ -7,6 +7,6 @@
 > 스펀지, 레인보우 플러그인은 API 호환 기능(예를 들어 Rainbow API 플러그인 모듈, 스펀지 작동 시스템)이 구현되어있지 않아 작동하지 않습니다. 향후 버들스펀지파워드 API의 통합으로 API 내부적으로 추가됩니다.
 
 # 릴리즈 버전
-NogyangSpigotCraftBukkit-Paperclip-1.21.4-R0.1-SNAPSHOT-Reobf.jar
+NogyangSpigot-Paperclip-1.21.4-R0.1-SNAPSHOT-Reobf.jar
 
 
