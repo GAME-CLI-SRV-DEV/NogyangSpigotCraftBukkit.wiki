@@ -9,6 +9,6 @@
 # 릴리즈 버전
 | Bukkit API 서버 | SpongeAPI 브릿지 플러그인 버전 |
 |-----------------|-----------------|
-NogyangSpigot-Paperclip-1.21.4-R0.1-SNAPSHOT-Reobf.jar | 1.0.0-8.0.0-SNAPSHOT |
-
-
+| NogyangSpigot-Paperclip-1.21.4-R0.1-SNAPSHOT-Reobf.jar | 8.0.0-SNAPSHOT |
+| NogyangSpigot-Paperclip-1.20.6-R0.1-SNAPSHOT-Reobf.jar | - |
+| NogyangSpigot-Paperclip-1.20.4-R0.1-SNAPSHOT-Reobf.jar | - |
